@@ -14,6 +14,7 @@ Skills are `SKILL.md` files that teach CereWorker how to use specific tools, API
 | [github](skills/github/SKILL.md) | GitHub operations via `gh` CLI |
 | [docker](skills/docker/SKILL.md) | Docker container management |
 | [http-api](skills/http-api/SKILL.md) | HTTP API calls via httpFetch |
+| [twitter-x](skills/twitter-x/SKILL.md) | Post tweets and read timeline via X API v2 |
 | [web-research](skills/web-research/SKILL.md) | Web research via webSearch |
 | [cron-task](skills/cron-task/SKILL.md) | Best practices for recurring autonomous tasks |
 
